@@ -281,7 +281,6 @@ to the same task. Pass `maxRetries: 0` to turn retries off.
 - Errors: https://solver.uno/en/docs/errors
 - llms.txt: https://solver.uno/llms.txt
 - llms-full.txt: https://solver.uno/llms-full.txt
-- agents.md: https://solver.uno/agents.md
 - Telegram: https://t.me/solveruno
 - Pricing: https://solver.uno/en/pricing
 
